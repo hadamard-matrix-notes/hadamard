@@ -1,4 +1,4 @@
-# Hadamard Lab
+# Hadamard Matrix Notes
 
 AI-assisted research on quaternary and real Hadamard matrices.
 
