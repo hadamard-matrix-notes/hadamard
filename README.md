@@ -20,6 +20,11 @@ this repository. Independent verification, correction and further
 development are warmly encouraged. Acknowledgment of the source, 
 in accordance with ordinary scholarly practice, would be appreciated.
 
+## Citation
+
+When citing material from this repository, please use the
+name **Hadamard Matrix Notes**.
+
 ## Contents
 
 - [Matrices](matrices/) — Explicit quaternary Hadamard matrices,
